@@ -1,0 +1,4 @@
+[workspace]
+members = ["crates/game", "crates/app", "crates/ui_bevy", "crates/ui_cli"]
+
+resolver = "2"
